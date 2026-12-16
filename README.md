@@ -1,7 +1,7 @@
 <div align="center">
 
   <a href="https://github.com/Drxxhi">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=1793D1¢er=true&vCenter=true&width=650&lines=Drxxhi+%7C+Arch+Linux;drxxhi%40archlinux" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=1793D1¢er=true&vCenter=true&width=650&lines=drxxhi+%7C+archlinux+%26+w11" alt="Typing SVG" />
   </a>
 
   <br/>
