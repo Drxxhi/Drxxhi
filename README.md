@@ -28,12 +28,16 @@
 
 ---
 
-<h3 align="center">💻 Setup</h3>
+<div align="center">
+
+### 💻 Setup
 
 | 🖥️ Desktop | 💼 Laptop |
-| :--- | :--- |
+| :---: | :---: |
 | **CPU:** Ryzen 5 7500F | **Model:** Lenovo Yoga 510 |
 | **GPU:** RX 7600 8GB | **OS:** Arch Linux (XFCE) |
 | **RAM:** 32GB DDR5 6000MHz | **Shell:** Zsh + Starship |
 | **Mobo:** ASUS PRIME B650M-A WIFI II | |
 | **SSD:** Crucial P3 1TB NVMe | |
+
+</div>
