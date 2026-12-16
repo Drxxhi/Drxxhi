@@ -1,10 +1,10 @@
 <div align="center">
 
-  <a href="https://github.com/Drxxhi">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=1793D1¢er=true&vCenter=true&width=650&lines=drxxhi+%7C+archlinux+%26+w11" alt="Typing SVG" />
-  </a>
-
-  <br/>
+  <p align="center">
+    <a href="https://github.com/Drxxhi">
+      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=1793D1¢er=true&vCenter=true&width=420&height=45&lines=drxxhi+%7C+archlinux+%26+w11" alt="Typing SVG" />
+    </a>
+  </p>
 
   <p>
     <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" alt="Arch Linux" />
